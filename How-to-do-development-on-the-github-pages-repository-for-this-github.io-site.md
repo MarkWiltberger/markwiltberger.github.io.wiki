@@ -1,8 +1,8 @@
-Navigate to the local directory on your laptop for this github.io repository.
-Open VS Code from Terminal in this directory.
-Open Obsidian and switch to the workspace for this repository.
-Do any editing or new pages.
-Check changes on local server.
-Commit changes locally.
-Then add changes to production branch.
-Then push production branch to GitHub.
+1. Navigate to the local directory on your laptop for this github.io repository.
+2. Open VS Code from Terminal in this directory.
+3. Open Obsidian and switch to the workspace for this repository.
+4. Do any editing or new pages.
+5. Check changes on local server.
+6. Commit changes locally.
+7. Then add changes to production branch.
+8. Then push production branch to GitHub.
