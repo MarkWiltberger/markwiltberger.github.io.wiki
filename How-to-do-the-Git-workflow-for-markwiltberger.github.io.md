@@ -1,6 +1,6 @@
 1. In local, create a branch from `gh-pages-dev` with the name of the GitHub issue to be addressed. - 
 2. Commit changes to the branch.
-3. `git pull origin gh-pages-origin` to ensure local has the latest commits.
+3. `git pull origin gh-pages-dev` to ensure local has the latest commits.
 4. `git pull origin prod` to ensure local has the latest commits.
 5. Push branch to `origin`.  
   a. When pushing branch for the first time, use `--set-upstream` flag to create the branch in `origin`.  
